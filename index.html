@@ -200,7 +200,7 @@
 
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 shadow-2xs text-[11px] font-mono font-medium text-slate-600 mb-4">
-                <span class="text-teal-600 font-semibold">6 CORE SYSTEMS</span>
+                <span class="text-teal-600 font-semibold">8 CORE SYSTEMS</span>
                 <span>•</span>
                 <span>VISUAL BIO-SCAN</span>
             </div>
@@ -246,6 +246,8 @@
                     <button onclick="quickSearch('กระเพาะ')" class="px-2.5 py-1 rounded-full bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 transition font-medium">กระเพาะ</button>
                     <button onclick="quickSearch('กระดูก')" class="px-2.5 py-1 rounded-full bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 transition font-medium">กระดูก</button>
                     <button onclick="quickSearch('กล้ามเนื้อ')" class="px-2.5 py-1 rounded-full bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 transition font-medium">กล้ามเนื้อ</button>
+                    <button onclick="quickSearch('ต่อมไร้ท่อ')" class="px-2.5 py-1 rounded-full bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 transition font-medium">ต่อมไร้ท่อ</button>
+                    <button onclick="quickSearch('สืบพันธุ์')" class="px-2.5 py-1 rounded-full bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 transition font-medium">สืบพันธุ์</button>
                 </div>
 
                 <!-- Search Dropdown -->
@@ -258,16 +260,16 @@
     <!-- ==================== BENTO BODY EXPLORER ==================== -->
     <main id="explorer" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
 
-        <!-- 6 System Selector Pills -->
+        <!-- 8 System Selector Pills -->
         <div class="mb-6">
             <div class="flex items-center justify-between mb-2 px-1">
-                <span class="text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-400">SYSTEMS // 01–06</span>
+                <span class="text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-400">SYSTEMS // 01–08</span>
                 <span id="activeSystemBadge" class="text-[11px] font-mono font-semibold text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full border border-indigo-100">
                     SYS // 01 • CIRCULATORY
                 </span>
             </div>
-            <div id="systemSelectorGrid" class="relative flex lg:grid lg:grid-cols-6 gap-2.5 overflow-x-auto no-scrollbar pb-1">
-                <div id="systemSlidingTrack" class="hidden lg:block sliding-indicator absolute top-0 left-0 h-[calc(100%-4px)] rounded-2xl bg-slate-900 shadow-md pointer-events-none z-0" style="width: 16.666%;"></div>
+            <div id="systemSelectorGrid" class="relative flex lg:grid lg:grid-cols-4 gap-2.5 overflow-x-auto no-scrollbar pb-1">
+                <div id="systemSlidingTrack" class="hidden"></div>
             </div>
         </div>
 
@@ -454,7 +456,7 @@
         </div>
     </main>
 
-    <!-- ==================== QUICK VISUAL 5-QUESTION CHECK ==================== -->
+    <!-- ==================== QUICK VISUAL 6-QUESTION CHECK ==================== -->
     <section id="quiz-section" class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
         <div class="bento-card p-6 sm:p-8 relative overflow-hidden">
             <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-teal-500 via-indigo-500 to-teal-500"></div>
@@ -462,20 +464,20 @@
             <div class="flex items-center justify-between gap-3 mb-5">
                 <div>
                     <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-indigo-600">VISUAL CHECK</span>
-                    <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">เช็กความเข้าใจ 5 ข้อ</h2>
+                    <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">เช็กความเข้าใจ 6 ข้อ</h2>
                 </div>
                 <span id="quizScoreLive" class="font-mono text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full border border-teal-200">
-                    0 / 5
+                    0 / 6
                 </span>
             </div>
 
             <div class="mb-5">
                 <div class="flex items-center justify-between text-[11px] font-mono text-slate-400 mb-1.5">
-                    <span id="quizProgressText">Q01 / 05</span>
-                    <span id="quizPercentProgress">20%</span>
+                    <span id="quizProgressText">Q01 / 06</span>
+                    <span id="quizPercentProgress">17%</span>
                 </div>
                 <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
-                    <div id="quizProgressBar" class="h-full bg-gradient-to-r from-teal-500 to-indigo-600 rounded-full transition-all duration-300" style="width: 20%"></div>
+                    <div id="quizProgressBar" class="h-full bg-gradient-to-r from-teal-500 to-indigo-600 rounded-full transition-all duration-300" style="width: 17%"></div>
                 </div>
             </div>
 
@@ -982,6 +984,148 @@
                         `
                     }
                 ]
+            },
+            {
+                id: 'endocrine',
+                code: 'SYS // 07',
+                name: 'ระบบต่อมไร้ท่อ',
+                enName: 'ENDOCRINE',
+                accentGradient: 'from-cyan-600 to-indigo-600',
+                iconSvg: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><circle cx="12" cy="6" r="2.5"/><circle cx="7" cy="16" r="2.5"/><circle cx="17" cy="16" r="2.5"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 8.5v3.5m0 0l-3.5 2.5M12 12l3.5 2.5"/></svg>`,
+                schematicSvg: `<svg viewBox="0 0 100 50" class="w-full h-full"><circle cx="22" cy="25" r="7" fill="#0891B2"/><path d="M29,25 H71" stroke="#4F46E5" stroke-width="2.5" stroke-dasharray="4 3"/><circle cx="78" cy="25" r="8" fill="#0D9488"/></svg>`,
+                roleChips: ['หลั่งฮอร์โมน', 'คุมเมแทบอลิซึม', 'รักษาสมดุลภายใน'],
+                metrics: [
+                    { label: 'MAJOR GLANDS', value: '8 Glands', pct: 88 },
+                    { label: 'TRANSPORT', value: 'Bloodstream', pct: 95 },
+                    { label: 'FEEDBACK', value: 'Negative Loop', pct: 90 }
+                ],
+                keyChips: [
+                    { title: 'Metabolism', tag: 'คุมอัตราเผาผลาญพลังงาน' },
+                    { title: 'Glucose Balance', tag: 'คุมระดับน้ำตาลในเลือด' },
+                    { title: 'Growth & Stress', tag: 'การเจริญเติบโตและตอบสนองเครียด' },
+                    { title: 'Homeostasis', tag: 'สมดุลน้ำ เกลือแร่ แคลเซียม' }
+                ],
+                flowSteps: [
+                    { step: '01', label: 'รับสัญญาณสมดุล', sub: 'Hypothalamus' },
+                    { step: '02', label: 'หลั่งฮอร์โมน', sub: 'เข้าสู่กระแสเลือด' },
+                    { step: '03', label: 'จับตัวรับเป้าหมาย', sub: 'Target Receptors' }
+                ],
+                bars: [
+                    { label: 'Metabolic Control', pct: 92, color: 'bg-teal-600' },
+                    { label: 'Feedback Precision', pct: 89, color: 'bg-indigo-600' }
+                ],
+                disorders: [
+                    { name: 'โรคเบาหวาน', tag: 'DIABETES MELLITUS' },
+                    { name: 'ภาวะไทรอยด์เป็นพิษ / ต่ำ', tag: 'THYROID DISORDER' },
+                    { name: 'กลุ่มอาการคุชชิง', tag: 'CUSHING SYNDROME' }
+                ],
+                careChips: ['ลดน้ำตาลขัดสี', 'นอนเป็นเวลา', 'จัดการความเครียด', 'ตรวจระดับน้ำตาลและไทรอยด์'],
+                organs: [
+                    {
+                        id: 'thyroid',
+                        name: 'ต่อมไทรอยด์',
+                        latin: 'GLANDULA THYROIDEA',
+                        tags: ['หลั่ง T3 & T4', 'คุมเผาผลาญ', 'ใช้ไอโอดีน'],
+                        miniSvg: `<svg viewBox="0 0 36 36" class="w-7 h-7"><path d="M10 13 C14 13 16 17 18 17 C20 17 22 13 26 13 C28 18 26 24 21 23 C19 22 17 22 15 23 C10 24 8 18 10 13 Z" fill="#06B6D4"/></svg>`,
+                        svgMarkup: `
+                            <path d="M148,108 C153,108 156,113 160,113 C164,113 167,108 172,108 C175,114 172,122 165,120 C162,119 158,119 155,120 C148,122 145,114 148,108 Z" fill="#0891B2" stroke="#164E63" stroke-width="1.6"/>
+                        `
+                    },
+                    {
+                        id: 'adrenal-glands',
+                        name: 'ต่อมหมวกไต',
+                        latin: 'GLANDULAE SUPRARENALES',
+                        tags: ['หลั่ง Cortisol', 'หลั่ง Adrenaline', 'ตอบสนองความเครียด'],
+                        miniSvg: `<svg viewBox="0 0 36 36" class="w-7 h-7"><path d="M9 22 Q13 13 17 22 Z" fill="#6366F1"/><path d="M19 22 Q23 13 27 22 Z" fill="#6366F1"/></svg>`,
+                        svgMarkup: `
+                            <path d="M134,232 Q140,222 146,232 Z" fill="#4F46E5" stroke="#312E81" stroke-width="1.5"/>
+                            <path d="M174,232 Q180,222 186,232 Z" fill="#4F46E5" stroke="#312E81" stroke-width="1.5"/>
+                        `
+                    },
+                    {
+                        id: 'pancreas-islets',
+                        name: 'ตับอ่อน (ไอส์เลต)',
+                        latin: 'PANCREAS',
+                        tags: ['หลั่ง Insulin', 'หลั่ง Glucagon', 'คุมน้ำตาลในเลือด'],
+                        miniSvg: `<svg viewBox="0 0 36 36" class="w-7 h-7"><path d="M8 21 C12 15 24 15 28 19 C25 24 14 25 8 21 Z" fill="#14B8A6"/></svg>`,
+                        svgMarkup: `
+                            <path d="M144,228 C154,222 174,223 182,229 C175,236 154,236 144,228 Z" fill="#0D9488" stroke="#115E59" stroke-width="1.6"/>
+                        `
+                    }
+                ]
+            },
+            {
+                id: 'reproductive',
+                code: 'SYS // 08',
+                name: 'ระบบสืบพันธุ์',
+                enName: 'REPRODUCTIVE',
+                accentGradient: 'from-violet-600 to-teal-600',
+                iconSvg: `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><circle cx="9" cy="14" r="4"/><circle cx="15" cy="10" r="4"/><path stroke-linecap="round" stroke-linejoin="round" d="M18 7l3-3m0 0h-3m3 0v3M9 18v3m-2-1.5h4"/></svg>`,
+                schematicSvg: `<svg viewBox="0 0 100 50" class="w-full h-full"><circle cx="50" cy="11" r="5" fill="#4F46E5"/><path d="M50,16 V31 L34,39 M50,31 L66,39" stroke="#0D9488" stroke-width="2.2" stroke-linecap="round" fill="none"/><circle cx="31" cy="40" r="5" fill="#7C3AED"/><circle cx="69" cy="40" r="5" fill="#7C3AED"/></svg>`,
+                roleChips: ['สร้างเซลล์สืบพันธุ์', 'ผลิตฮอร์โมนเพศ', 'ดำรงเผ่าพันธุ์'],
+                metrics: [
+                    { label: 'CHROMOSOMES', value: '23 (n) Haploid', pct: 84 },
+                    { label: 'HORMONE AXIS', value: 'HPG Loop', pct: 92 },
+                    { label: 'OVARIAN CYCLE', value: '~28 Days', pct: 78 }
+                ],
+                keyChips: [
+                    { title: 'Gametogenesis', tag: 'สร้างอสุจิและเซลล์ไข่ (Meiosis)' },
+                    { title: 'Sex Hormones', tag: 'Estrogen, Progesterone, Testosterone' },
+                    { title: 'Fertilization', tag: 'การปฏิสนธิและการฝังตัว' },
+                    { title: 'Secondary Traits', tag: 'พัฒนาลักษณะทางเพศเมื่อเข้าสู่วัยรุ่น' }
+                ],
+                flowSteps: [
+                    { step: '01', label: 'สั่งการจากสมอง', sub: 'GnRH → FSH / LH' },
+                    { step: '02', label: 'อวัยวะเพศทำงาน', sub: 'สร้างเซลล์ + ฮอร์โมน' },
+                    { step: '03', label: 'ป้อนกลับสมดุล', sub: 'Negative Feedback' }
+                ],
+                bars: [
+                    { label: 'Endocrine Regulation', pct: 91, color: 'bg-indigo-600' },
+                    { label: 'Gamete Maturation', pct: 86, color: 'bg-teal-600' }
+                ],
+                disorders: [
+                    { name: 'ภาวะถุงน้ำรังไข่หลายใบ', tag: 'PCOS' },
+                    { name: 'เยื่อบุโพรงมดลูกเจริญผิดที่', tag: 'ENDOMETRIOSIS' },
+                    { name: 'ต่อมลูกหมากโต', tag: 'BPH' }
+                ],
+                careChips: ['สุขอนามัยจุดซ่อนเร้น', 'วัคซีน HPV', 'ตรวจคัดกรองประจำปี', 'พักผ่อนลดความเครียด'],
+                organs: [
+                    {
+                        id: 'hpg-axis',
+                        name: 'ต่อมใต้สมอง (แกน HPG)',
+                        latin: 'HYPOPHYSIS',
+                        tags: ['หลั่ง FSH & LH', 'กระตุ้นรังไข่/อัณฑะ', 'ควบคุมรอบเดือน'],
+                        miniSvg: `<svg viewBox="0 0 36 36" class="w-7 h-7"><circle cx="18" cy="14" r="6" fill="#818CF8"/><path d="M18 20 V30" stroke="#2DD4BF" stroke-width="2.4" stroke-dasharray="3 2"/></svg>`,
+                        svgMarkup: `
+                            <circle cx="160" cy="64" r="7.5" fill="#4F46E5" stroke="#312E81" stroke-width="1.8"/>
+                            <path d="M160,72 L160,296" fill="none" stroke="#6366F1" stroke-width="1.8" stroke-dasharray="4 4"/>
+                        `
+                    },
+                    {
+                        id: 'uterus-tract',
+                        name: 'มดลูกและท่อนำไข่',
+                        latin: 'UTERUS & TUBES',
+                        tags: ['รองรับการฝังตัว', 'เยื่อบุโพรงมดลูก', 'ท่อนำไข่ปฏิสนธิ'],
+                        miniSvg: `<svg viewBox="0 0 36 36" class="w-7 h-7"><path d="M9 12 Q18 16 27 12 L22 25 Q18 28 14 25 Z" fill="#7C3AED"/></svg>`,
+                        svgMarkup: `
+                            <path d="M144,292 Q160,286 176,292 L169,314 Q160,319 151,314 Z" fill="#7C3AED" stroke="#4C1D95" stroke-width="1.6"/>
+                            <path d="M144,292 Q132,286 126,294 M176,292 Q188,286 194,294" fill="none" stroke="#0D9488" stroke-width="2.4" stroke-linecap="round"/>
+                        `
+                    },
+                    {
+                        id: 'gonads',
+                        name: 'รังไข่ / อัณฑะ',
+                        latin: 'OVARIA / TESTES',
+                        tags: ['สร้างเซลล์สืบพันธุ์', 'ผลิตฮอร์โมนเพศ', 'ต่อมเพศหลัก'],
+                        miniSvg: `<svg viewBox="0 0 36 36" class="w-7 h-7"><ellipse cx="12" cy="19" rx="5" ry="7" fill="#14B8A6"/><ellipse cx="24" cy="19" rx="5" ry="7" fill="#14B8A6"/></svg>`,
+                        svgMarkup: `
+                            <ellipse cx="126" cy="298" rx="6.5" ry="9" fill="#0D9488" stroke="#115E59" stroke-width="1.6"/>
+                            <ellipse cx="194" cy="298" rx="6.5" ry="9" fill="#0D9488" stroke="#115E59" stroke-width="1.6"/>
+                            <ellipse cx="152" cy="328" rx="5.5" ry="7.5" fill="#14B8A6" fill-opacity="0.85" stroke="#115E59" stroke-width="1.4"/>
+                            <ellipse cx="168" cy="328" rx="5.5" ry="7.5" fill="#14B8A6" fill-opacity="0.85" stroke="#115E59" stroke-width="1.4"/>
+                        `
+                    }
+                ]
             }
         ];
 
@@ -1015,6 +1159,12 @@
                 options: ['Actin & Myosin', 'Collagen & Elastin', 'Albumin & Globulin', 'Insulin & Glucagon'],
                 correctIndex: 0,
                 hint: 'Sliding Filament ใช้ ATP ร่วมกับ Ca²⁺'
+            },
+            {
+                question: 'ฮอร์โมนคู่ใดจากต่อมใต้สมองส่วนหน้าทำหน้าที่กระตุ้นการทำงานของรังไข่และอัณฑะ?',
+                options: ['FSH & LH', 'Insulin & Glucagon', 'TSH & ACTH', 'Oxytocin & ADH'],
+                correctIndex: 0,
+                hint: 'FSH และ LH ควบคุมการสร้างเซลล์สืบพันธุ์และฮอร์โมนเพศในแกน HPG'
             }
         ];
 
@@ -1154,6 +1304,27 @@
                         <line x1="166" y1="158" x2="192" y2="158" stroke="#FDA4AF" stroke-width="2" stroke-dasharray="3 3"/>
                     </g>
                 `;
+            } else if (system.id === 'endocrine') {
+                ctrlLabel.textContent = 'HORMONE STREAM • HOMEOSTASIS';
+                ctrlBtns.innerHTML = `
+                    <span class="px-2 py-0.5 rounded-md bg-cyan-50 text-cyan-700 border border-cyan-200">FEEDBACK LOOP</span>
+                `;
+                physLayer.innerHTML = `
+                    <path d="M160,64 L160,114 L163,228 L140,230 M163,228 L180,230" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-dasharray="5 9" style="animation: flowDash 2.2s linear infinite;"/>
+                    <circle cx="160" cy="114" r="14" fill="none" stroke="#0891B2" stroke-width="1.3" class="radar-pulse"/>
+                    <circle cx="163" cy="228" r="14" fill="none" stroke="#0D9488" stroke-width="1.3" class="radar-pulse"/>
+                `;
+            } else if (system.id === 'reproductive') {
+                ctrlLabel.textContent = 'HPG AXIS • FSH / LH SIGNAL';
+                ctrlBtns.innerHTML = `
+                    <span class="px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 border border-violet-200">ENDOCRINE LOOP</span>
+                `;
+                physLayer.innerHTML = `
+                    <path d="M160,68 L160,296 L126,298 M160,296 L194,298" fill="none" stroke="#A78BFA" stroke-width="2.2" stroke-dasharray="6 10" style="animation: flowDash 2.4s linear infinite;"/>
+                    <circle cx="160" cy="64" r="12" fill="none" stroke="#6366F1" stroke-width="1.3" class="radar-pulse"/>
+                    <circle cx="126" cy="298" r="11" fill="none" stroke="#14B8A6" stroke-width="1.3" class="radar-pulse"/>
+                    <circle cx="194" cy="298" r="11" fill="none" stroke="#14B8A6" stroke-width="1.3" class="radar-pulse"/>
+                `;
             }
         }
 
@@ -1183,13 +1354,8 @@
 
         function updateSystemSlidingIndicator() {
             const track = document.getElementById('systemSlidingTrack');
-            const buttons = document.querySelectorAll('#systemSelectorGrid .system-pill-btn');
-            if (!track || buttons.length === 0) return;
-            const activeIdx = bodySystemsData.findIndex(s => s.id === currentSystemId);
-            const targetBtn = buttons[activeIdx];
-            if (!targetBtn) return;
-            track.style.width = `${targetBtn.offsetWidth}px`;
-            track.style.transform = `translateX(${targetBtn.offsetLeft}px)`;
+            if (!track) return;
+            track.style.display = 'none';
         }
 
         function updateContentSlidingIndicator(tabKey) {
@@ -1202,15 +1368,14 @@
 
         function renderSystemSelector() {
             const container = document.getElementById('systemSelectorGrid');
-            const trackHtml = `<div id="systemSlidingTrack" class="hidden lg:block sliding-indicator absolute top-0 left-0 h-[calc(100%-4px)] rounded-2xl bg-slate-900 shadow-md pointer-events-none z-0"></div>`;
-            container.innerHTML = trackHtml + bodySystemsData.map(sys => {
+            container.innerHTML = bodySystemsData.map(sys => {
                 const isActive = sys.id === currentSystemId;
                 return `
                     <button
                         onclick="selectSystem('${sys.id}')"
-                        class="system-pill-btn tactile-pill relative z-10 group shrink-0 min-w-[155px] lg:min-w-0 flex items-center gap-2.5 p-3 rounded-2xl border text-left ${
+                        class="system-pill-btn tactile-pill relative z-10 group shrink-0 min-w-[165px] lg:min-w-0 flex items-center gap-2.5 p-3 rounded-2xl border text-left ${
                             isActive
-                            ? 'bg-slate-900 lg:bg-transparent text-white border-slate-900 lg:border-transparent shadow-md lg:shadow-none'
+                            ? 'bg-slate-900 text-white border-slate-900 shadow-md'
                             : 'bg-white hover:bg-slate-50 text-slate-800 border-slate-200 hover:border-slate-300'
                         }"
                     >
@@ -1228,7 +1393,6 @@
                     </button>
                 `;
             }).join('');
-            requestAnimationFrame(updateSystemSlidingIndicator);
         }
 
         function selectSystem(systemId, targetOrganId = null) {
